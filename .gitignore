@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+demo_outputs/*.obj
+demo_outputs/images/*.png
+.DS_Store
