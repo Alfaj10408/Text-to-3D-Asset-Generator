@@ -83,6 +83,7 @@ pip install -r requirements.txt
 2️⃣ Run the demo pipeline
 python app.py
 
+```
 
 ## 📸 Demo Outputs
 
